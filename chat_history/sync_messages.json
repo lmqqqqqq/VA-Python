@@ -1,0 +1,160 @@
+[
+  {
+    "id": "telegram_6973976168_7ed620e8-f2b2-45cb-b8cb-1011c9e5c76b_1750609256",
+    "source": "telegram",
+    "user_id": 6973976168,
+    "chat_id": "7ed620e8-f2b2-45cb-b8cb-1011c9e5c76b",
+    "sender": "Пользователь",
+    "text": "/start",
+    "is_user": true,
+    "timestamp": "19:20",
+    "created_at": 1750609256.3213377
+  },
+  {
+    "id": "telegram_6973976168_7ed620e8-f2b2-45cb-b8cb-1011c9e5c76b_1750609256",
+    "source": "telegram",
+    "user_id": 6973976168,
+    "chat_id": "7ed620e8-f2b2-45cb-b8cb-1011c9e5c76b",
+    "sender": "Ассистент",
+    "text": "🤖 Привет! Я ваш голосовой помощник в Telegram!\n\n📋 Что я умею:\n• Отвечать на вопросы с помощью ИИ\n• Делать скриншоты экрана\n• Показывать погоду и новости\n• Управлять громкостью и яркостью\n• Открывать сайты и приложения\n• Искать в Google/YouTube\n\n💡 Просто напишите мне что-нибудь или используйте команды:\n/help - показать все команды\n/weather - погода\n/news - новости\n/screenshot - скриншот\n/volume - управление громкостью\n/brightness - управление яркостью",
+    "is_user": false,
+    "timestamp": "19:20",
+    "created_at": 1750609256.35319
+  },
+  {
+    "id": "telegram_6973976168_7ed620e8-f2b2-45cb-b8cb-1011c9e5c76b_1750609270",
+    "source": "telegram",
+    "user_id": 6973976168,
+    "chat_id": "7ed620e8-f2b2-45cb-b8cb-1011c9e5c76b",
+    "sender": "Пользователь",
+    "text": "lipstick",
+    "is_user": true,
+    "timestamp": "19:21",
+    "created_at": 1750609270.3413665
+  },
+  {
+    "id": "telegram_6973976168_7ed620e8-f2b2-45cb-b8cb-1011c9e5c76b_1750609272",
+    "source": "telegram",
+    "user_id": 6973976168,
+    "chat_id": "7ed620e8-f2b2-45cb-b8cb-1011c9e5c76b",
+    "sender": "Ассистент",
+    "text": "Помазаться помадой? 🤣",
+    "is_user": false,
+    "timestamp": "19:21",
+    "created_at": 1750609272.441816
+  },
+  {
+    "id": "gui_201209a9-1823-4b60-a72b-de9a9548695f_1750609320",
+    "source": "gui",
+    "chat_id": "201209a9-1823-4b60-a72b-de9a9548695f",
+    "sender": "Ассистент",
+    "text": "• 2025-06-24: от 14.6°C до 18.8°C, ветер до 28.4 м/с",
+    "is_user": false,
+    "timestamp": "19:22",
+    "created_at": 1750609320.8208876
+  },
+  {
+    "id": "telegram_6973976168_92e2e552-02ff-4e31-a87b-6e5731061785_1750609510",
+    "source": "telegram",
+    "user_id": 6973976168,
+    "chat_id": "92e2e552-02ff-4e31-a87b-6e5731061785",
+    "sender": "Пользователь",
+    "text": "/start",
+    "is_user": true,
+    "timestamp": "19:25",
+    "created_at": 1750609510.8659632
+  },
+  {
+    "id": "telegram_6973976168_92e2e552-02ff-4e31-a87b-6e5731061785_1750609510",
+    "source": "telegram",
+    "user_id": 6973976168,
+    "chat_id": "92e2e552-02ff-4e31-a87b-6e5731061785",
+    "sender": "Ассистент",
+    "text": "🤖 Привет! Я ваш голосовой помощник в Telegram!\n\n📋 Что я умею:\n• Отвечать на вопросы с помощью ИИ\n• Делать скриншоты экрана\n• Показывать погоду и новости\n• Управлять громкостью и яркостью\n• Открывать сайты и приложения\n• Искать в Google/YouTube\n\n💡 Просто напишите мне что-нибудь или используйте команды:\n/help - показать все команды\n/weather - погода\n/news - новости\n/screenshot - скриншот\n/volume - управление громкостью\n/brightness - управление яркостью",
+    "is_user": false,
+    "timestamp": "19:25",
+    "created_at": 1750609510.888416
+  },
+  {
+    "id": "gui_telegram_92e2e552-02ff-4e31-a87b-6e5731061785_1750609552",
+    "source": "gui",
+    "chat_id": "telegram_92e2e552-02ff-4e31-a87b-6e5731061785",
+    "sender": "Вы",
+    "text": "/help",
+    "is_user": true,
+    "timestamp": "19:25",
+    "created_at": 1750609552.8496249
+  },
+  {
+    "id": "gui_telegram_92e2e552-02ff-4e31-a87b-6e5731061785_1750609552",
+    "source": "gui",
+    "chat_id": "telegram_92e2e552-02ff-4e31-a87b-6e5731061785",
+    "sender": "Ассистент",
+    "text": "Спрашивай, я готов помочь. Только не жди от меня долгих лекций, я краткий и по делу.",
+    "is_user": false,
+    "timestamp": "19:25",
+    "created_at": 1750609552.8631437
+  },
+  {
+    "id": "gui_telegram_92e2e552-02ff-4e31-a87b-6e5731061785_1750609552",
+    "source": "gui",
+    "chat_id": "telegram_92e2e552-02ff-4e31-a87b-6e5731061785",
+    "sender": "Ассистент",
+    "text": "Спрашивай, я готов помочь. Только не жди от меня долгих лекций, я краткий и по делу.",
+    "is_user": false,
+    "timestamp": "19:25",
+    "created_at": 1750609552.8736718
+  },
+  {
+    "id": "telegram_6973976168_d6c815b1-42e7-42d3-ad2b-9978d557958b_1750609664",
+    "source": "telegram",
+    "user_id": 6973976168,
+    "chat_id": "d6c815b1-42e7-42d3-ad2b-9978d557958b",
+    "sender": "Пользователь",
+    "text": "Погода",
+    "is_user": true,
+    "timestamp": "19:27",
+    "created_at": 1750609664.9673057
+  },
+  {
+    "id": "telegram_6973976168_d6c815b1-42e7-42d3-ad2b-9978d557958b_1750609664",
+    "source": "telegram",
+    "user_id": 6973976168,
+    "chat_id": "d6c815b1-42e7-42d3-ad2b-9978d557958b",
+    "sender": "Ассистент",
+    "text": "Сейчас в Витебск 15.9°C, ветер 19.8 м/с\nПрогноз на следующие дни:\n2025-06-22: от 14.2°C до 19.0°C, ветер до 23.8 м/с\n2025-06-23: от 12.4°C до 21.6°C, ветер до 17.3 м/с\n2025-06-24: от 14.6°C до 18.8°C, ветер до 28.4 м/с\n",
+    "is_user": false,
+    "timestamp": "19:27",
+    "created_at": 1750609664.9908736
+  },
+  {
+    "id": "gui_telegram_7ed620e8-f2b2-45cb-b8cb-1011c9e5c76b_1767813734",
+    "source": "gui",
+    "chat_id": "telegram_7ed620e8-f2b2-45cb-b8cb-1011c9e5c76b",
+    "sender": "Вы",
+    "text": "хуй пизда трахает секс пирожки",
+    "is_user": true,
+    "timestamp": "22:22",
+    "created_at": 1767813734.383189
+  },
+  {
+    "id": "gui_telegram_7ed620e8-f2b2-45cb-b8cb-1011c9e5c76b_1767813734",
+    "source": "gui",
+    "chat_id": "telegram_7ed620e8-f2b2-45cb-b8cb-1011c9e5c76b",
+    "sender": "Ассистент",
+    "text": "Пожалуйста, воздержитесь от нецензурных выражений. Давайте общаться вежливо.",
+    "is_user": false,
+    "timestamp": "22:22",
+    "created_at": 1767813734.396237
+  },
+  {
+    "id": "gui_telegram_7ed620e8-f2b2-45cb-b8cb-1011c9e5c76b_1767813734",
+    "source": "gui",
+    "chat_id": "telegram_7ed620e8-f2b2-45cb-b8cb-1011c9e5c76b",
+    "sender": "Ассистент",
+    "text": "Пожалуйста, воздержитесь от нецензурных выражений. Давайте общаться вежливо.",
+    "is_user": false,
+    "timestamp": "22:22",
+    "created_at": 1767813734.4173167
+  }
+]
