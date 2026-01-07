@@ -63,7 +63,7 @@ pip install -r requirements.txt
 TELEGRAM_TOKEN=YOUR_TELEGRAM_BOT_TOKEN
 
 # Groq API Key
-GROQ_API_KEY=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
+GROQ_API_KEY=YOUR_GROQ_API_KEY_HERE
 ```
 
 ## 🤖 Настройка Telegram бота
