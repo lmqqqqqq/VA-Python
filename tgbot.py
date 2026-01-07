@@ -506,7 +506,7 @@ def main(page: ft.Page):
 
     # Инициализация Groq клиента
     try:
-        client = Groq(api_key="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")
+        client = Groq(api_key="YOUR_GROQ_API_KEY_HERE")
     except Exception as e:
         print(f"Ошибка инициализации Groq: {e}")
         client = None

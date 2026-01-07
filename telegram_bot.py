@@ -28,7 +28,7 @@ load_dotenv()
 
 # Конфигурация
 TELEGRAM_TOKEN = os.getenv("TELEGRAM_TOKEN", "7893818636:AAHlorSEIai_GV4NYYW6FcjkSnAQ3zyuD7I")
-GROQ_API_KEY = os.getenv("GROQ_API_KEY", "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")
+GROQ_API_KEY = os.getenv("GROQ_API_KEY", "YOUR_GROQ_API_KEY_HERE")
 
 # Инициализация клиентов
 groq_client = Groq(api_key=GROQ_API_KEY)
